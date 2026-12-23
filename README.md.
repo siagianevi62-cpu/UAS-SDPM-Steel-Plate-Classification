@@ -46,10 +46,13 @@ Model terbaik pada pengujian adalah Random Forest dengan:
 - Notebook `.ipynb`: kode, preprocessing, eksperimen, dan evaluasi model.
 - Python `.py`: kode Python proyek.
 
-## Penulis
-Evi Yolan Sari Siagian  
-NIM: 21S23024  
-Program Studi Manajemen Rekayasa
+## Author & Portfolio
+
+**Author:** Evi Yolan Sari Siagian
+
+**LinkedIn Portfolio:** [View My LinkedIn Projects](https://www.linkedin.com/in/evi-siagian/details/projects/)
+
+**GitHub Repository:** [Steel Plate Classification](https://github.com/siagianevi62-cpu/UAS-SDPM-Steel-Plate-Classification)
 
 ## Catatan
 Proyek ini merupakan tugas Ujian Akhir Semester mata kuliah Sains Data dan Pembelajaran Mesin (SDPM).
