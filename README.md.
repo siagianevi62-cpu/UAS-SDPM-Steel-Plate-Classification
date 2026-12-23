@@ -1,3 +1,14 @@
+## Dataset
+
+**Dataset:** Steel Plates Faults
+
+**Source:** UCI Machine Learning Repository
+
+**Original Dataset:** 
+https://archive.ics.uci.edu/dataset/198/steel+plates+faults
+
+**Dataset File (Google Drive):**
+[Download Steel Plates Faults Dataset](PASTE_LINK_GOOGLE_DRIVE_DI_SINI)
 # Klasifikasi Jenis Cacat pada Pelat Baja Menggunakan Machine Learning dan Deep Learning
 
 ## Deskripsi Proyek
@@ -42,3 +53,4 @@ Program Studi Manajemen Rekayasa
 
 ## Catatan
 Proyek ini merupakan tugas Ujian Akhir Semester mata kuliah Sains Data dan Pembelajaran Mesin (SDPM).
+
