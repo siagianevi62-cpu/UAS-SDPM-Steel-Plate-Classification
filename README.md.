@@ -1,0 +1,44 @@
+# Klasifikasi Jenis Cacat pada Pelat Baja Menggunakan Machine Learning dan Deep Learning
+
+## Deskripsi Proyek
+Proyek ini bertujuan untuk mengklasifikasikan jenis cacat pada pelat baja berdasarkan karakteristik hasil inspeksi menggunakan pendekatan Machine Learning dan Deep Learning.
+
+## Dataset
+Dataset yang digunakan adalah **Steel Plates Faults Dataset** dari UCI Machine Learning Repository.
+
+Sumber: https://archive.ics.uci.edu/dataset/198/steel+plates+faults
+
+Dataset terdiri dari 1.941 data, 27 fitur input, dan 7 kelas cacat, yaitu Pastry, Z-Scratch, K-Scratch, Stains, Dirtiness, Bumps, dan Other Faults.
+
+## Metode
+Model yang dibandingkan:
+1. Random Forest
+2. Artificial Neural Network (ANN)
+3. Deep Neural Network (DNN)
+4. DNN dengan Dropout
+
+## Hasil Evaluasi
+Model terbaik pada pengujian adalah Random Forest dengan:
+- Accuracy: 82,88%
+- Macro F1-score: 0,8378
+
+## Teknologi
+- Python
+- Google Colab
+- Pandas
+- NumPy
+- Scikit-learn
+- TensorFlow
+- Matplotlib
+
+## File Proyek
+- Notebook `.ipynb`: kode, preprocessing, eksperimen, dan evaluasi model.
+- Python `.py`: kode Python proyek.
+
+## Penulis
+Evi Yolan Sari Siagian  
+NIM: 21S23024  
+Program Studi Manajemen Rekayasa
+
+## Catatan
+Proyek ini merupakan tugas Ujian Akhir Semester mata kuliah Sains Data dan Pembelajaran Mesin (SDPM).
